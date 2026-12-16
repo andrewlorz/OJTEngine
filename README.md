@@ -1,4 +1,4 @@
-# OJTEngine
+# OJT-Engine
 
 A modular Luau script hub and utility suite for Roblox with a **SimpleLib**-powered interface, built alongside **OJT-Ware** as a separate project.
 
