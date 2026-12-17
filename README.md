@@ -12,6 +12,7 @@ A modular Luau script hub and utility suite for Roblox with a **SimpleLib**-powe
 
 - Built in **Luau** following the modular structure of OJTWare, refactored around SimpleLib for cleaner state and UI management.
 - Separates core UI handling from per-game modules so new game scripts can be added independently.
+- Come see the development [here](https://github.com/andrewlorz/OJTEngine/blob/main/changelogs.md)
 
 ## Credits
 
