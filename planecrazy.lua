@@ -2,7 +2,7 @@ local SimpleLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/Ica
 
 local Window = SimpleLib:Window("OJT-Engine: Plane Crazy")
 
-local Tab1 = Window:AddSection("OJT-Ware 1.4.1")
+local Tab1 = Window:AddSection("OJT-Ware 1.5")
 
 Tab1:Label("DONT CLICK THIS IF YOU ALREADY HAVE OJTWARE OPEN")
 
