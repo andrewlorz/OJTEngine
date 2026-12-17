@@ -2,12 +2,12 @@ local SimpleLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/Ica
 
 local Window = SimpleLib:Window("OJT-Engine: Plane Crazy")
 
-local Tab1 = Window:AddSection("OJT-Ware 1.4")
+local Tab1 = Window:AddSection("OJT-Ware 1.4.1")
 
-Tab1:Label("you know the drill intern, just get it done")
+Tab1:Label("DONT CLICK THIS IF YOU ALREADY HAVE OJTWARE OPEN")
 
 Tab1:Button("Execute", function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/hypotisctic/ojteyesonlycuddy/refs/heads/main/menusource.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTWare/refs/heads/main/menusource.lua"))()
 end)
 
 Tab1:Label("Rejoin game")
@@ -23,7 +23,7 @@ Tab1:Label("Also another SimpleLib GUI, so don't minimize!")
 Tab1:Label("Features Honda Civic and Toyota Hilux")
 
 Tab1:Button("Execute", function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/hypotisctic/ojteyesonlycuddy/refs/heads/main/ignoregui.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/ignoregui.lua"))()
 end)
 
 local Tab1 = Window:AddSection("Gamepasses")
@@ -52,7 +52,7 @@ Tab1:Button("Execute", function()
     Tab1:Label("MAKE SURE TO HAVE THE TEMPLATE FROM SAMET")
 
     Tab1:Button("Execute", function()
-        loadstring(game:HttpGet('https://raw.githubusercontent.com/hypotisctic/ojteyesonlycuddy/refs/heads/main/ignore.lua'))()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/ignore.lua'))()
     end)
 
     local Tab1 = Window:AddSection("Compliance Drone/Mech")

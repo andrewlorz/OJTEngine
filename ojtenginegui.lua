@@ -1,20 +1,31 @@
 local SimpleLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/IcantAffordSynapse/SimpleLib/refs/heads/main/SimpleLib.lua"))()
 
-local Window = SimpleLib:Window("Speed Clicker")
+local Window = SimpleLib:Window("OJT-Engine")
 
-local Tab1 = Window:AddSection("Autofarm")
+local Tab1 = Window:AddSection("Information")
 
-Tab1:Toggle("Autoclicker", false, function(bool)
-    local Event = game:GetService("ReplicatedStorage").IncreaseSpeed
-    while true do
-        Event:FireServer()
-        task.wait()
-    end
+Tab1:Label("OJT-Engine is a collection of scripts for various games")
+
+Tab1:Label("Most buttons that you will click will show another GUI window")
+
+local Tab1 = Window:AddSection("Plane Crazy")
+
+Tab1:Label("Opens OJT-Engine: Plane Crazy")
+
+Tab1:Label("Have the corresponding templates from PCSC or Blender")
+
+Tab1:Label("If you don't know what this is, don't click it")
+
+Tab1:Label("There are some free gamepass scripts, too")
+
+Tab1:Button("Execute", function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/planecrazy.lua"))()
 end)
 
-Tab1:Button("This is a Button", function()
-    local pl = game.Players.LocalPlayer.Character.HumanoidRootPart
-    local tp = CFrame.new(452.068, 1, 10811.380)
+local Tab1 = Window:AddSection("WLS 3")
 
-    pl.CFrame = tp
+Tab1:Label("Opens OJT-Engine: WLS 3")
+
+Tab1:Button("Execute", function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/wls.lua"))()
 end)
