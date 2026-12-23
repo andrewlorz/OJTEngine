@@ -2,6 +2,11 @@
 
 All notable changes to **OJT-Engine** are documented in this file.
 
+## [1.6] — 2026-12-23
+
+### Added
+  —Added a "nuker" (loopfling everyone) script for a multiinstance bot farm
+
 ## [1.5] — 2026-12-22
 
 ### Added
