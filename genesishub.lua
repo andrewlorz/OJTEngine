@@ -250,7 +250,7 @@ end
 --====================--
 
 UtilsTab:CreateButton({
-Name = "FE Motorcycle",
+Name = "Unload the GUI",
 Callback = function()
 Rayfield:Destroy()
 end
