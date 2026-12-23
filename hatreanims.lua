@@ -11,5 +11,23 @@ local Tab1 = Window:AddSection("FE Genesis")
 Tab1:Label("Opens an unofficial genesis hub btw")
 
 Tab1:Button("Execute", function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/hatreanims/genesishub.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/genesishub.lua"))()
+end)
+
+local Tab1 = Window:AddSection("24 Hours")
+
+Tab1:Label("All credit goes to White Hat")
+
+Tab1:Button("Execute", function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/24hours.lua"))()
+end)
+
+local Tab1 = Window:AddSection("Uhhhhhh Reanim")
+
+Tab1:Label("Pretty heavy and complicated, but its the best")
+
+Tab1:Label("Turn OFF physics glue if you want to fling ppl")
+
+Tab1:Button("Execute", function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/STEVE-916-create/Uhhhhhh/main/source/reanim.lua"))()
 end)
