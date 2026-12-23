@@ -8,6 +8,12 @@ Tab1:Label("OJT-Engine is a collection of scripts for various games")
 
 Tab1:Label("Most buttons that you will click will show another GUI window")
 
+Tab1:Label("also heres a loopfling script")
+
+Tab1:Button("Execute", function()
+    loadstring(game:HttpGet('https://pastebin.com/raw/BTeNp4e7'))()
+end)
+
 local Tab1 = Window:AddSection("Plane Crazy")
 
 Tab1:Label("Opens OJT-Engine: Plane Crazy")
