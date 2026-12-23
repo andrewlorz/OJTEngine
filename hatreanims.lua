@@ -31,3 +31,28 @@ Tab1:Label("Turn OFF physics glue if you want to fling ppl")
 Tab1:Button("Execute", function()
     loadstring(game:HttpGet("https://raw.githubusercontent.com/STEVE-916-create/Uhhhhhh/main/source/reanim.lua"))()
 end)
+
+local Tab1 = Window:AddSection("FE Vancuit")
+
+Tab1:Label("Executes Vancuit, an ak-47 kinda script (sucks)")
+
+Tab1:Label("Credits to ImPatrick")
+
+Tab1:Button("Execute", function()
+    getgenv().Configuration = {
+        ["allowshiftlock"] = true;
+        ["ctrltp"] = false;
+        ["placeholders"] = false;
+        ["clickfling"] = false;
+        ["highlightflingtargets"] = true;
+        ["discharscripts"] = true;
+        ["flingchangestate"] = 3;
+        ["respawntp"] = 3;
+        ["breakjointsmethod"] = 1;
+        ["simrad"] = true;
+        ["hidedeatheffect"] = true;
+        ["permadeath"] = false;
+    }
+
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/randomstring0/qwertys/refs/heads/main/qwerty10.lua"))()
+end)
