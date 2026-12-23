@@ -29,3 +29,11 @@ Tab1:Label("Opens OJT-Engine: WLS 3")
 Tab1:Button("Execute", function()
     loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/wls.lua"))()
 end)
+
+local Tab1 = Window:AddSection("Hat Reanims")
+
+Tab1:Label("Opens OJT-Engine: Hat Reanims")
+
+Tab1:Button("Execute", function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/hatreanims.lua"))()
+end)
