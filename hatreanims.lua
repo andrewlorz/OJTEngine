@@ -2,10 +2,6 @@ local SimpleLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/Ica
 
 local Window = SimpleLib:Window("OJT-Engine: Hat Reanims")
 
-local Tab1 = Window:AddSection("Information")
-
-Tab1:Label("This is a collection of skid scripts that require hat rigs")
-
 local Tab1 = Window:AddSection("FE Genesis")
 
 Tab1:Label("Opens an unofficial genesis hub btw")
