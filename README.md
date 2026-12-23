@@ -19,6 +19,6 @@ A modular Luau script hub and utility suite for Roblox with a **SimpleLib**-powe
 - **GUI Manager:** [SimpleLib](https://github.com/IcantAffordSynapse/SimpleLib)
 - **Auto Builder (Blender / BABFT → Plane Crazy):** Third-party module integrated into OJTEngine (not authored by me; credit to the original creator).
 
-## Desktop View
+## Desktop View (version 1.2)
 
 <img width="585" height="365" alt="Screenshot_2026-12-17_07-18-54" src="https://github.com/user-attachments/assets/3c89b04b-c0a8-4b2f-a2b9-9b9640ba9d9b" />
